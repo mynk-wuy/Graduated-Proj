@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "409125654721",
+    "firebase_url": "https://smarthome-andrew-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smarthome-andrew",
+    "storage_bucket": "smarthome-andrew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409125654721:android:33398a2a99eff2b0bd0440",
+        "android_client_info": {
+          "package_name": "com.example.smarthome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKHcoYGDhpaRYsTZYT98_uqVvEfLs143I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

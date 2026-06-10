@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0F4F8"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DANH BẠ NGƯỜI DÙNG"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💳 DANH SÁCH THẺ RFID"
+            android:textStyle="bold"
+            android:textColor="#2980B9"/>
+        <Button
+            android:id="@+id/btnAddRFID_Manage"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_alignParentEnd="true"
+            android:text="+ THÊM"
+            android:textSize="10sp"
+            android:backgroundTint="#2980B9" />
+    </RelativeLayout>
+
+    <ListView
+        android:id="@+id/lvRFID"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🖐️ DANH SÁCH VÂN TAY"
+            android:textStyle="bold"
+            android:textColor="#27AE60"/>
+        <Button
+            android:id="@+id/btnAddFinger_Manage"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_alignParentEnd="true"
+            android:text="+ THÊM"
+            android:textSize="10sp"
+            android:backgroundTint="#27AE60" />
+    </RelativeLayout>
+
+    <ListView
+        android:id="@+id/lvFinger"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp"/>
+
+    <Button
+        android:id="@+id/btnBack_Manage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="QUAY LẠI"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#7F8C8D"/>
+</LinearLayout>

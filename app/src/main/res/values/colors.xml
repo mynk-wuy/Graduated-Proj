@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="chart_temp">#E74C3C</color>
+    <color name="chart_humidity">#3498DB</color>
+    <color name="chart_light">#F39C12</color>
+    <color name="chart_gas">#27AE60</color>
+    <color name="button_gray">#7F8C8D</color>
+</resources>

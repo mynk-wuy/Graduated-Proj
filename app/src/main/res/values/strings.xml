@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">smarthome</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="chart_title_temp">📈 BIỂU ĐỒ NHIỆT ĐỘ</string>
+    <string name="chart_title_humidity">📈 BIỂU ĐỒ ĐỘ ẨM</string>
+    <string name="chart_title_light">📈 BIỂU ĐỒ ÁNH SÁNG</string>
+    <string name="chart_title_gas">📈 BIỂU ĐỒ KHÍ GAS</string>
+    <string name="label_temp">Nhiệt độ</string>
+    <string name="label_humidity">Độ ẩm</string>
+    <string name="label_light">Độ sáng</string>
+    <string name="label_gas">Nồng độ Gas</string>
+    <string name="unit_temp">°C</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_lux">Lux</string>
+    <string name="current_value">%1$.1f %2$s</string>
+    <string name="max_stat_no_data">🔥 Cao nhất: Chưa có dữ liệu</string>
+    <string name="min_stat_no_data">❄️ Thấp nhất: Chưa có dữ liệu</string>
+    <string name="max_stat">🔥 Cao nhất: %1$.1f %2$s (Lúc %3$s)</string>
+    <string name="min_stat">❄️ Thấp nhất: %1$.1f %2$s (Lúc %3$s)</string>
+    <string name="no_data_text">Đang tải dữ liệu hoặc chưa có dữ liệu trong khoảng thời gian này...</string>
+</resources>

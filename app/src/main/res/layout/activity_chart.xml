@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0F4F8"
+    android:padding="16dp"
+    android:fitsSystemWindows="true">
+
+    <TextClock
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:format24Hour="'Hôm nay:' dd/MM/yyyy - HH:mm:ss"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#7F8C8D"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvChartTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BIỂU ĐỒ..."
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:elevation="2dp"
+        android:layout_marginBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="8dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hiện tại: " android:textSize="18sp" android:textColor="#34495E"/>
+            <TextView android:id="@+id/tvCurrentValueInChart" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- " android:textSize="24sp" android:textStyle="bold" android:textColor="#E74C3C"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvMaxStat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔥 Cao nhất: --"
+            android:textColor="#C0392B"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/tvMinStat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="❄️ Thấp nhất: --"
+            android:textColor="#2980B9"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="12dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnFilter30S" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30 Giây" style="?android:attr/buttonBarButtonStyle" android:textColor="#E74C3C" android:textStyle="bold"/>
+            <Button android:id="@+id/btnFilter1M" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1 Phút" style="?android:attr/buttonBarButtonStyle" android:textColor="#2980B9"/>
+            <Button android:id="@+id/btnFilter1H" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1 Giờ" style="?android:attr/buttonBarButtonStyle" android:textColor="#2980B9"/>
+            <Button android:id="@+id/btnFilter6H" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="6 Giờ" style="?android:attr/buttonBarButtonStyle" android:textColor="#2980B9"/>
+            <Button android:id="@+id/btnFilter12H" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12 Giờ" style="?android:attr/buttonBarButtonStyle" android:textColor="#2980B9"/>
+            <Button android:id="@+id/btnFilter24H" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1 Ngày" style="?android:attr/buttonBarButtonStyle" android:textColor="#2980B9"/>
+            <Button android:id="@+id/btnFilterDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📅 Chọn Ngày" style="?android:attr/buttonBarButtonStyle" android:textColor="#E67E22"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <com.github.mikephil.charting.charts.LineChart
+        android:id="@+id/lineChart"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:padding="8dp"/>
+
+    <Button
+        android:id="@+id/btnBackFromChart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⬅ QUAY LẠI BẢNG ĐIỀU KHIỂN"
+        android:backgroundTint="#F44336"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>
